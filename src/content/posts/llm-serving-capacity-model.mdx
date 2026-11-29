@@ -128,7 +128,7 @@ P95 TTFT(묶음 도착) ≈ 0.95 × N × 프리필 1회 시간
 
 이 계단이 서버의 한계인지 측정 방식의 산물인지 가르려고, 같은 워크로드를 Poisson 간격으로 보내는 open-loop 스윕을 추가했습니다.
 
-<Figure caption="kanana-2-3b, 입력 2,000 / 출력 500 고정. closed-loop은 동시성, Poisson은 Little's Law로 계산한 시스템 안 평균 요청 수(처리량 × 평균 E2E)입니다. Poisson의 마지막 점은 처리량이 포화된 도착률(RTX λ 6, GB10 λ 0.85)입니다.">
+<Figure caption="kanana-2-3b, 입력 2,000 / 출력 500 고정. closed-loop은 동시성, Poisson은 Little's Law로 계산한 시스템 안 평균 요청 수(처리량 × 평균 E2E)입니다. Poisson의 마지막 점은 처리량이 포화된 도착률(RTX λ 6, GB10 λ 0.85)입니다. GB10의 끝에서 두 번째 점(λ 0.7, 약 31)은 TTFT가 1초 근처지만 P95 TPOT이 152 ms로 SLO를 넘은 지점입니다.">
   <TtftArrivalPattern />
 </Figure>
 
