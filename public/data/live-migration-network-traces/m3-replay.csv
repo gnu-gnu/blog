@@ -1,0 +1,715 @@
+rtt,traffic,event,bo,n,paused_ms,detector,drop_runs,drop_mean,ci_lo,ci_hi,pre_runs
+2,bulk-p2v,baseline,-,3,,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,bulk-p2v,baseline,-,3,,lost-update 50ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,baseline,-,3,,lost-update 200ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,baseline,-,3,,stale-snapshot 50ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,baseline,-,3,,lastwrite,0,0.0,0.0,0.708,0
+2,bulk-p2v,baseline,-,3,,conntrack INVALID,0,0.0,0.0,0.708,0
+2,bulk-p2v,baseline,-,3,,Suricata 경보,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,30,3,60.0,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,30,3,60.0,lost-update 50ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,30,3,60.0,lost-update 200ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,30,3,60.0,stale-snapshot 50ms,2,0.67,0.094,0.992,0
+2,bulk-p2v,migration,30,3,60.0,lastwrite,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,30,3,60.0,conntrack INVALID,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,30,3,60.0,Suricata 경보,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,100,3,131.4,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,100,3,131.4,lost-update 50ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,100,3,131.4,lost-update 200ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,100,3,131.4,stale-snapshot 50ms,1,0.33,0.008,0.906,0
+2,bulk-p2v,migration,100,3,131.4,lastwrite,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,100,3,131.4,conntrack INVALID,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,100,3,131.4,Suricata 경보,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,500,3,531.0,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,500,3,531.0,lost-update 50ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,500,3,531.0,lost-update 200ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,500,3,531.0,stale-snapshot 50ms,1,0.67,0.008,0.906,0
+2,bulk-p2v,migration,500,3,531.0,lastwrite,1,0.33,0.008,0.906,0
+2,bulk-p2v,migration,500,3,531.0,conntrack INVALID,0,0.0,0.0,0.708,0
+2,bulk-p2v,migration,500,3,531.0,Suricata 경보,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,30,3,56.1,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,30,3,56.1,lost-update 50ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,30,3,56.1,lost-update 200ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,30,3,56.1,stale-snapshot 50ms,1,1.33,0.008,0.906,0
+2,bulk-p2v,pause+drop,30,3,56.1,lastwrite,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,30,3,56.1,conntrack INVALID,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,30,3,56.1,Suricata 경보,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,100,3,126.0,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,100,3,126.0,lost-update 50ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,100,3,126.0,lost-update 200ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,100,3,126.0,stale-snapshot 50ms,3,1.33,0.292,1.0,0
+2,bulk-p2v,pause+drop,100,3,126.0,lastwrite,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,100,3,126.0,conntrack INVALID,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,100,3,126.0,Suricata 경보,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,500,3,526.2,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,500,3,526.2,lost-update 50ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,500,3,526.2,lost-update 200ms,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,500,3,526.2,stale-snapshot 50ms,1,0.33,0.008,0.906,0
+2,bulk-p2v,pause+drop,500,3,526.2,lastwrite,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,500,3,526.2,conntrack INVALID,0,0.0,0.0,0.708,0
+2,bulk-p2v,pause+drop,500,3,526.2,Suricata 경보,0,0.0,0.0,0.708,0
+2,rr-p2v,baseline,-,3,,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,rr-p2v,baseline,-,3,,lost-update 50ms,0,0.0,0.0,0.708,0
+2,rr-p2v,baseline,-,3,,lost-update 200ms,0,0.0,0.0,0.708,0
+2,rr-p2v,baseline,-,3,,stale-snapshot 50ms,0,0.0,0.0,0.708,0
+2,rr-p2v,baseline,-,3,,lastwrite,0,0.0,0.0,0.708,0
+2,rr-p2v,baseline,-,3,,conntrack INVALID,0,0.0,0.0,0.708,0
+2,rr-p2v,baseline,-,3,,Suricata 경보,0,0.0,0.0,0.708,0
+2,rr-p2v,migration,30,3,59.6,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,rr-p2v,migration,30,3,59.6,lost-update 50ms,3,6.67,0.292,1.0,0
+2,rr-p2v,migration,30,3,59.6,lost-update 200ms,3,10.0,0.292,1.0,0
+2,rr-p2v,migration,30,3,59.6,stale-snapshot 50ms,3,1.67,0.292,1.0,0
+2,rr-p2v,migration,30,3,59.6,lastwrite,3,5.33,0.292,1.0,0
+2,rr-p2v,migration,30,3,59.6,conntrack INVALID,0,0.0,0.0,0.708,0
+2,rr-p2v,migration,30,3,59.6,Suricata 경보,0,0.0,0.0,0.708,0
+2,rr-p2v,migration,100,3,131.2,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,rr-p2v,migration,100,3,131.2,lost-update 50ms,3,16.0,0.292,1.0,0
+2,rr-p2v,migration,100,3,131.2,lost-update 200ms,3,22.33,0.292,1.0,0
+2,rr-p2v,migration,100,3,131.2,stale-snapshot 50ms,3,4.0,0.292,1.0,0
+2,rr-p2v,migration,100,3,131.2,lastwrite,3,8.0,0.292,1.0,0
+2,rr-p2v,migration,100,3,131.2,conntrack INVALID,0,0.0,0.0,0.708,0
+2,rr-p2v,migration,100,3,131.2,Suricata 경보,0,0.0,0.0,0.708,0
+2,rr-p2v,migration,500,3,532.2,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,rr-p2v,migration,500,3,532.2,lost-update 50ms,3,16.0,0.292,1.0,0
+2,rr-p2v,migration,500,3,532.2,lost-update 200ms,3,24.0,0.292,1.0,0
+2,rr-p2v,migration,500,3,532.2,stale-snapshot 50ms,3,4.0,0.292,1.0,0
+2,rr-p2v,migration,500,3,532.2,lastwrite,0,0.0,0.0,0.708,0
+2,rr-p2v,migration,500,3,532.2,conntrack INVALID,0,0.0,0.0,0.708,0
+2,rr-p2v,migration,500,3,532.2,Suricata 경보,0,0.0,0.0,0.708,0
+2,rr-p2v,pause+drop,30,3,56.0,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,rr-p2v,pause+drop,30,3,56.0,lost-update 50ms,3,12.0,0.292,1.0,0
+2,rr-p2v,pause+drop,30,3,56.0,lost-update 200ms,3,18.0,0.292,1.0,0
+2,rr-p2v,pause+drop,30,3,56.0,stale-snapshot 50ms,3,3.0,0.292,1.0,0
+2,rr-p2v,pause+drop,30,3,56.0,lastwrite,3,5.33,0.292,1.0,0
+2,rr-p2v,pause+drop,30,3,56.0,conntrack INVALID,0,0.0,0.0,0.708,0
+2,rr-p2v,pause+drop,30,3,56.0,Suricata 경보,0,0.0,0.0,0.708,0
+2,rr-p2v,pause+drop,100,3,126.0,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,rr-p2v,pause+drop,100,3,126.0,lost-update 50ms,3,16.0,0.292,1.0,0
+2,rr-p2v,pause+drop,100,3,126.0,lost-update 200ms,3,22.33,0.292,1.0,0
+2,rr-p2v,pause+drop,100,3,126.0,stale-snapshot 50ms,3,4.0,0.292,1.0,0
+2,rr-p2v,pause+drop,100,3,126.0,lastwrite,3,8.0,0.292,1.0,0
+2,rr-p2v,pause+drop,100,3,126.0,conntrack INVALID,0,0.0,0.0,0.708,0
+2,rr-p2v,pause+drop,100,3,126.0,Suricata 경보,0,0.0,0.0,0.708,0
+2,rr-p2v,pause+drop,500,3,526.2,strict (정상 검증기),0,0.0,0.0,0.708,0
+2,rr-p2v,pause+drop,500,3,526.2,lost-update 50ms,3,16.0,0.292,1.0,0
+2,rr-p2v,pause+drop,500,3,526.2,lost-update 200ms,3,24.0,0.292,1.0,0
+2,rr-p2v,pause+drop,500,3,526.2,stale-snapshot 50ms,3,4.0,0.292,1.0,0
+2,rr-p2v,pause+drop,500,3,526.2,lastwrite,0,0.0,0.0,0.708,0
+2,rr-p2v,pause+drop,500,3,526.2,conntrack INVALID,0,0.0,0.0,0.708,0
+2,rr-p2v,pause+drop,500,3,526.2,Suricata 경보,0,0.0,0.0,0.708,0
+20,bulk-p2v,baseline,-,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,baseline,-,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,baseline,-,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,baseline,-,5,,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,baseline,-,5,,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,baseline,-,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,baseline,-,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,min,5,29.9,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,min,5,29.9,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,min,5,29.9,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,min,5,29.9,stale-snapshot 50ms,3,0.8,0.147,0.947,0
+20,bulk-p2v,migration,min,5,29.9,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,min,5,29.9,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,min,5,29.9,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,30,5,59.3,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,30,5,59.3,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,30,5,59.3,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,30,5,59.3,stale-snapshot 50ms,4,0.8,0.284,0.995,0
+20,bulk-p2v,migration,30,5,59.3,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,30,5,59.3,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,30,5,59.3,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,100,5,131.9,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,100,5,131.9,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,100,5,131.9,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,100,5,131.9,stale-snapshot 50ms,1,0.2,0.005,0.716,0
+20,bulk-p2v,migration,100,5,131.9,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,100,5,131.9,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,100,5,131.9,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,500,5,531.7,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,500,5,531.7,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,500,5,531.7,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,500,5,531.7,stale-snapshot 50ms,2,0.8,0.053,0.853,0
+20,bulk-p2v,migration,500,5,531.7,lastwrite,3,2.0,0.147,0.947,0
+20,bulk-p2v,migration,500,5,531.7,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,500,5,531.7,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,2000,5,2030.3,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,2000,5,2030.3,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,2000,5,2030.3,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,2000,5,2030.3,stale-snapshot 50ms,1,0.2,0.005,0.716,0
+20,bulk-p2v,migration,2000,5,2030.3,lastwrite,1,0.8,0.005,0.716,0
+20,bulk-p2v,migration,2000,5,2030.3,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,migration,2000,5,2030.3,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,min,5,36.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,min,5,36.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,min,5,36.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,min,5,36.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,min,5,36.0,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,min,5,36.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,min,5,36.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,30,5,56.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,30,5,56.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,30,5,56.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,30,5,56.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,30,5,56.0,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,30,5,56.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,30,5,56.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,100,5,126.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,100,5,126.0,lost-update 50ms,1,0.4,0.005,0.716,0
+20,bulk-p2v,pause-only,100,5,126.0,lost-update 200ms,1,0.2,0.005,0.716,0
+20,bulk-p2v,pause-only,100,5,126.0,stale-snapshot 50ms,1,0.2,0.005,0.716,0
+20,bulk-p2v,pause-only,100,5,126.0,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,100,5,126.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,100,5,126.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,500,5,526.2,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,500,5,526.2,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,500,5,526.2,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,500,5,526.2,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,500,5,526.2,lastwrite,5,1.0,0.478,1.0,0
+20,bulk-p2v,pause-only,500,5,526.2,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,500,5,526.2,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,2000,5,2026.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,2000,5,2026.1,lost-update 50ms,5,54.6,0.478,1.0,0
+20,bulk-p2v,pause-only,2000,5,2026.1,lost-update 200ms,5,178.0,0.478,1.0,0
+20,bulk-p2v,pause-only,2000,5,2026.1,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,2000,5,2026.1,lastwrite,5,3.0,0.478,1.0,0
+20,bulk-p2v,pause-only,2000,5,2026.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause-only,2000,5,2026.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,min,5,36.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,min,5,36.1,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,min,5,36.1,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,min,5,36.1,stale-snapshot 50ms,1,0.4,0.005,0.716,0
+20,bulk-p2v,pause+drop,min,5,36.1,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,min,5,36.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,min,5,36.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,30,5,55.9,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,30,5,55.9,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,30,5,55.9,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,30,5,55.9,stale-snapshot 50ms,2,0.4,0.053,0.853,0
+20,bulk-p2v,pause+drop,30,5,55.9,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,30,5,55.9,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,30,5,55.9,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,100,5,126.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,100,5,126.1,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,100,5,126.1,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,100,5,126.1,stale-snapshot 50ms,2,0.6,0.053,0.853,0
+20,bulk-p2v,pause+drop,100,5,126.1,lastwrite,1,0.2,0.005,0.716,0
+20,bulk-p2v,pause+drop,100,5,126.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,100,5,126.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,500,5,526.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,500,5,526.1,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,500,5,526.1,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,500,5,526.1,stale-snapshot 50ms,2,0.8,0.053,0.853,0
+20,bulk-p2v,pause+drop,500,5,526.1,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,500,5,526.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,pause+drop,500,5,526.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,min,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,min,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,min,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,min,5,,stale-snapshot 50ms,3,1.8,0.147,0.947,0
+20,bulk-p2v,link-blackhole,min,5,,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,min,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,min,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,30,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,30,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,30,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,30,5,,stale-snapshot 50ms,3,0.8,0.147,0.947,0
+20,bulk-p2v,link-blackhole,30,5,,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,30,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,30,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,100,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,100,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,100,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,100,5,,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,100,5,,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,100,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,100,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,500,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,500,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,500,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,500,5,,stale-snapshot 50ms,2,0.8,0.053,0.853,0
+20,bulk-p2v,link-blackhole,500,5,,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,500,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-p2v,link-blackhole,500,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,baseline,-,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,baseline,-,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,baseline,-,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,baseline,-,5,,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,baseline,-,5,,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,baseline,-,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,baseline,-,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,min,5,28.4,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,min,5,28.4,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,min,5,28.4,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,min,5,28.4,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,min,5,28.4,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,min,5,28.4,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,min,5,28.4,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,30,5,59.5,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,30,5,59.5,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,30,5,59.5,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,30,5,59.5,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,30,5,59.5,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,30,5,59.5,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,30,5,59.5,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,100,5,130.4,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,100,5,130.4,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,100,5,130.4,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,100,5,130.4,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,100,5,130.4,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,100,5,130.4,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,100,5,130.4,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,500,5,535.2,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,500,5,535.2,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,500,5,535.2,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,500,5,535.2,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,500,5,535.2,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,500,5,535.2,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,500,5,535.2,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,2000,5,2033.3,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,2000,5,2033.3,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,2000,5,2033.3,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,2000,5,2033.3,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,2000,5,2033.3,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,2000,5,2033.3,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,migration,2000,5,2033.3,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,min,5,36.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,min,5,36.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,min,5,36.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,min,5,36.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,min,5,36.0,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,min,5,36.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,min,5,36.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,30,5,56.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,30,5,56.1,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,30,5,56.1,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,30,5,56.1,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,30,5,56.1,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,30,5,56.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,30,5,56.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,100,5,126.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,100,5,126.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,100,5,126.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,100,5,126.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,100,5,126.0,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,100,5,126.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,100,5,126.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,500,5,526.2,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,500,5,526.2,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,500,5,526.2,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,500,5,526.2,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,500,5,526.2,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,500,5,526.2,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,500,5,526.2,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,2000,5,2026.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,2000,5,2026.1,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,2000,5,2026.1,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,2000,5,2026.1,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,2000,5,2026.1,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,2000,5,2026.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause-only,2000,5,2026.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,min,5,36.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,min,5,36.1,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,min,5,36.1,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,min,5,36.1,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,min,5,36.1,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,min,5,36.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,min,5,36.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,30,5,56.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,30,5,56.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,30,5,56.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,30,5,56.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,30,5,56.0,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,30,5,56.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,30,5,56.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,100,5,126.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,100,5,126.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,100,5,126.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,100,5,126.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,100,5,126.0,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,100,5,126.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,100,5,126.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,500,5,526.2,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,500,5,526.2,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,500,5,526.2,lost-update 200ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,500,5,526.2,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,500,5,526.2,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,500,5,526.2,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,pause+drop,500,5,526.2,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,min,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,min,5,,lost-update 50ms,4,24.6,0.284,0.995,0
+20,bulk-v2p,link-blackhole,min,5,,lost-update 200ms,3,11.8,0.147,0.947,0
+20,bulk-v2p,link-blackhole,min,5,,stale-snapshot 50ms,3,11.8,0.147,0.947,0
+20,bulk-v2p,link-blackhole,min,5,,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,min,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,min,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,30,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,30,5,,lost-update 50ms,4,33.6,0.284,0.995,0
+20,bulk-v2p,link-blackhole,30,5,,lost-update 200ms,4,20.0,0.284,0.995,0
+20,bulk-v2p,link-blackhole,30,5,,stale-snapshot 50ms,4,21.6,0.284,0.995,0
+20,bulk-v2p,link-blackhole,30,5,,lastwrite,0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,30,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,30,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,100,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,100,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,100,5,,lost-update 200ms,4,1.6,0.284,0.995,0
+20,bulk-v2p,link-blackhole,100,5,,stale-snapshot 50ms,3,19.4,0.147,0.947,0
+20,bulk-v2p,link-blackhole,100,5,,lastwrite,5,1.0,0.478,1.0,0
+20,bulk-v2p,link-blackhole,100,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,100,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,500,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,500,5,,lost-update 50ms,1,1.6,0.005,0.716,0
+20,bulk-v2p,link-blackhole,500,5,,lost-update 200ms,2,1.6,0.053,0.853,0
+20,bulk-v2p,link-blackhole,500,5,,stale-snapshot 50ms,3,16.2,0.147,0.947,0
+20,bulk-v2p,link-blackhole,500,5,,lastwrite,5,1.2,0.478,1.0,0
+20,bulk-v2p,link-blackhole,500,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,bulk-v2p,link-blackhole,500,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,baseline,-,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,baseline,-,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,baseline,-,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,baseline,-,5,,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,baseline,-,5,,lastwrite,0,0.0,0.0,0.522,0
+20,conn,baseline,-,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,baseline,-,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,migration,min,5,28.3,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,migration,min,5,28.3,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,migration,min,5,28.3,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,migration,min,5,28.3,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,migration,min,5,28.3,lastwrite,0,0.0,0.0,0.522,0
+20,conn,migration,min,5,28.3,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,migration,min,5,28.3,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,migration,30,5,61.6,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,migration,30,5,61.6,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,migration,30,5,61.6,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,migration,30,5,61.6,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,migration,30,5,61.6,lastwrite,0,0.0,0.0,0.522,0
+20,conn,migration,30,5,61.6,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,migration,30,5,61.6,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,migration,100,5,131.5,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,migration,100,5,131.5,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,migration,100,5,131.5,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,migration,100,5,131.5,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,migration,100,5,131.5,lastwrite,0,0.0,0.0,0.522,0
+20,conn,migration,100,5,131.5,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,migration,100,5,131.5,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,migration,500,5,533.3,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,migration,500,5,533.3,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,migration,500,5,533.3,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,migration,500,5,533.3,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,migration,500,5,533.3,lastwrite,0,0.0,0.0,0.522,0
+20,conn,migration,500,5,533.3,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,migration,500,5,533.3,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,pause-only,min,5,36.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,pause-only,min,5,36.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,min,5,36.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,min,5,36.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,min,5,36.0,lastwrite,0,0.0,0.0,0.522,0
+20,conn,pause-only,min,5,36.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,pause-only,min,5,36.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,pause-only,30,5,56.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,pause-only,30,5,56.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,30,5,56.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,30,5,56.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,30,5,56.0,lastwrite,0,0.0,0.0,0.522,0
+20,conn,pause-only,30,5,56.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,pause-only,30,5,56.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,pause-only,100,5,126.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,pause-only,100,5,126.1,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,100,5,126.1,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,100,5,126.1,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,100,5,126.1,lastwrite,0,0.0,0.0,0.522,0
+20,conn,pause-only,100,5,126.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,pause-only,100,5,126.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,pause-only,500,5,526.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,pause-only,500,5,526.1,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,500,5,526.1,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,500,5,526.1,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,pause-only,500,5,526.1,lastwrite,0,0.0,0.0,0.522,0
+20,conn,pause-only,500,5,526.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,pause-only,500,5,526.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,pause+drop,min,5,36.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,pause+drop,min,5,36.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,min,5,36.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,min,5,36.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,min,5,36.0,lastwrite,0,0.0,0.0,0.522,0
+20,conn,pause+drop,min,5,36.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,pause+drop,min,5,36.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,pause+drop,30,5,56.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,pause+drop,30,5,56.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,30,5,56.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,30,5,56.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,30,5,56.0,lastwrite,0,0.0,0.0,0.522,0
+20,conn,pause+drop,30,5,56.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,pause+drop,30,5,56.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,pause+drop,100,5,126.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,pause+drop,100,5,126.1,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,100,5,126.1,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,100,5,126.1,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,100,5,126.1,lastwrite,0,0.0,0.0,0.522,0
+20,conn,pause+drop,100,5,126.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,pause+drop,100,5,126.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,pause+drop,500,5,526.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,pause+drop,500,5,526.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,500,5,526.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,500,5,526.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,pause+drop,500,5,526.0,lastwrite,0,0.0,0.0,0.522,0
+20,conn,pause+drop,500,5,526.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,pause+drop,500,5,526.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,min,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,link-blackhole,min,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,min,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,min,5,,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,min,5,,lastwrite,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,min,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,min,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,30,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,link-blackhole,30,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,30,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,30,5,,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,30,5,,lastwrite,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,30,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,30,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,100,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,link-blackhole,100,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,100,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,100,5,,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,100,5,,lastwrite,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,100,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,100,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,500,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,conn,link-blackhole,500,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,500,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,500,5,,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,500,5,,lastwrite,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,500,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,conn,link-blackhole,500,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,baseline,-,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,baseline,-,5,,lost-update 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,baseline,-,5,,lost-update 200ms,0,0.0,0.0,0.522,0
+20,rr-p2v,baseline,-,5,,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,baseline,-,5,,lastwrite,0,0.0,0.0,0.522,0
+20,rr-p2v,baseline,-,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,baseline,-,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,min,5,29.4,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,migration,min,5,29.4,lost-update 50ms,5,8.0,0.478,1.0,0
+20,rr-p2v,migration,min,5,29.4,lost-update 200ms,5,12.0,0.478,1.0,0
+20,rr-p2v,migration,min,5,29.4,stale-snapshot 50ms,5,3.8,0.478,1.0,0
+20,rr-p2v,migration,min,5,29.4,lastwrite,2,1.6,0.053,0.853,0
+20,rr-p2v,migration,min,5,29.4,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,min,5,29.4,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,30,5,59.2,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,migration,30,5,59.2,lost-update 50ms,5,14.0,0.478,1.0,0
+20,rr-p2v,migration,30,5,59.2,lost-update 200ms,5,19.6,0.478,1.0,0
+20,rr-p2v,migration,30,5,59.2,stale-snapshot 50ms,5,4.6,0.478,1.0,0
+20,rr-p2v,migration,30,5,59.2,lastwrite,5,4.8,0.478,1.0,0
+20,rr-p2v,migration,30,5,59.2,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,30,5,59.2,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,100,5,128.6,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,migration,100,5,128.6,lost-update 50ms,5,16.0,0.478,1.0,0
+20,rr-p2v,migration,100,5,128.6,lost-update 200ms,5,20.4,0.478,1.0,0
+20,rr-p2v,migration,100,5,128.6,stale-snapshot 50ms,5,4.0,0.478,1.0,0
+20,rr-p2v,migration,100,5,128.6,lastwrite,5,8.0,0.478,1.0,0
+20,rr-p2v,migration,100,5,128.6,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,100,5,128.6,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,500,5,531.6,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,migration,500,5,531.6,lost-update 50ms,5,15.2,0.478,1.0,0
+20,rr-p2v,migration,500,5,531.6,lost-update 200ms,5,22.8,0.478,1.0,0
+20,rr-p2v,migration,500,5,531.6,stale-snapshot 50ms,5,4.2,0.478,1.0,0
+20,rr-p2v,migration,500,5,531.6,lastwrite,1,0.4,0.005,0.716,0
+20,rr-p2v,migration,500,5,531.6,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,500,5,531.6,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,2000,5,2034.8,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,migration,2000,5,2034.8,lost-update 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,2000,5,2034.8,lost-update 200ms,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,2000,5,2034.8,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,2000,5,2034.8,lastwrite,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,2000,5,2034.8,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,migration,2000,5,2034.8,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,min,5,36.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,min,5,36.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,min,5,36.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,min,5,36.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,min,5,36.0,lastwrite,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,min,5,36.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,min,5,36.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,30,5,56.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,30,5,56.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,30,5,56.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,30,5,56.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,30,5,56.0,lastwrite,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,30,5,56.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,30,5,56.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,100,5,126.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,100,5,126.1,lost-update 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,100,5,126.1,lost-update 200ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,100,5,126.1,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,100,5,126.1,lastwrite,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,100,5,126.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,100,5,126.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,500,5,526.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,500,5,526.1,lost-update 50ms,5,8.0,0.478,1.0,0
+20,rr-p2v,pause-only,500,5,526.1,lost-update 200ms,4,2.8,0.284,0.995,0
+20,rr-p2v,pause-only,500,5,526.1,stale-snapshot 50ms,5,6.4,0.478,1.0,0
+20,rr-p2v,pause-only,500,5,526.1,lastwrite,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,500,5,526.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,500,5,526.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,2000,5,2026.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,2000,5,2026.0,lost-update 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,2000,5,2026.0,lost-update 200ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,2000,5,2026.0,stale-snapshot 50ms,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,2000,5,2026.0,lastwrite,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,2000,5,2026.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,pause-only,2000,5,2026.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,min,5,36.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,min,5,36.0,lost-update 50ms,5,17.6,0.478,1.0,0
+20,rr-p2v,pause+drop,min,5,36.0,lost-update 200ms,5,25.2,0.478,1.0,0
+20,rr-p2v,pause+drop,min,5,36.0,stale-snapshot 50ms,5,5.0,0.478,1.0,0
+20,rr-p2v,pause+drop,min,5,36.0,lastwrite,0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,min,5,36.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,min,5,36.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,30,5,56.0,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,30,5,56.0,lost-update 50ms,5,14.4,0.478,1.0,0
+20,rr-p2v,pause+drop,30,5,56.0,lost-update 200ms,5,21.6,0.478,1.0,0
+20,rr-p2v,pause+drop,30,5,56.0,stale-snapshot 50ms,5,3.6,0.478,1.0,0
+20,rr-p2v,pause+drop,30,5,56.0,lastwrite,5,4.8,0.478,1.0,0
+20,rr-p2v,pause+drop,30,5,56.0,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,30,5,56.0,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,100,5,126.1,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,100,5,126.1,lost-update 50ms,5,16.0,0.478,1.0,0
+20,rr-p2v,pause+drop,100,5,126.1,lost-update 200ms,5,24.0,0.478,1.0,0
+20,rr-p2v,pause+drop,100,5,126.1,stale-snapshot 50ms,5,4.0,0.478,1.0,0
+20,rr-p2v,pause+drop,100,5,126.1,lastwrite,5,8.0,0.478,1.0,0
+20,rr-p2v,pause+drop,100,5,126.1,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,100,5,126.1,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,500,5,526.2,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,500,5,526.2,lost-update 50ms,5,16.0,0.478,1.0,0
+20,rr-p2v,pause+drop,500,5,526.2,lost-update 200ms,5,24.0,0.478,1.0,0
+20,rr-p2v,pause+drop,500,5,526.2,stale-snapshot 50ms,5,4.0,0.478,1.0,0
+20,rr-p2v,pause+drop,500,5,526.2,lastwrite,0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,500,5,526.2,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,pause+drop,500,5,526.2,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,min,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,min,5,,lost-update 50ms,5,15.2,0.478,1.0,0
+20,rr-p2v,link-blackhole,min,5,,lost-update 200ms,5,22.8,0.478,1.0,0
+20,rr-p2v,link-blackhole,min,5,,stale-snapshot 50ms,5,4.4,0.478,1.0,0
+20,rr-p2v,link-blackhole,min,5,,lastwrite,3,1.2,0.147,0.947,0
+20,rr-p2v,link-blackhole,min,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,min,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,30,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,30,5,,lost-update 50ms,5,15.2,0.478,1.0,0
+20,rr-p2v,link-blackhole,30,5,,lost-update 200ms,5,22.8,0.478,1.0,0
+20,rr-p2v,link-blackhole,30,5,,stale-snapshot 50ms,5,4.6,0.478,1.0,0
+20,rr-p2v,link-blackhole,30,5,,lastwrite,5,5.6,0.478,1.0,0
+20,rr-p2v,link-blackhole,30,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,30,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,100,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,100,5,,lost-update 50ms,5,15.4,0.478,1.0,0
+20,rr-p2v,link-blackhole,100,5,,lost-update 200ms,5,22.8,0.478,1.0,0
+20,rr-p2v,link-blackhole,100,5,,stale-snapshot 50ms,5,4.4,0.478,1.0,0
+20,rr-p2v,link-blackhole,100,5,,lastwrite,5,10.6,0.478,1.0,0
+20,rr-p2v,link-blackhole,100,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,100,5,,Suricata 경보,0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,500,5,,strict (정상 검증기),0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,500,5,,lost-update 50ms,5,16.0,0.478,1.0,0
+20,rr-p2v,link-blackhole,500,5,,lost-update 200ms,5,24.0,0.478,1.0,0
+20,rr-p2v,link-blackhole,500,5,,stale-snapshot 50ms,5,4.0,0.478,1.0,0
+20,rr-p2v,link-blackhole,500,5,,lastwrite,3,1.2,0.147,0.947,0
+20,rr-p2v,link-blackhole,500,5,,conntrack INVALID,0,0.0,0.0,0.522,0
+20,rr-p2v,link-blackhole,500,5,,Suricata 경보,0,0.0,0.0,0.522,0
+80,bulk-p2v,baseline,-,3,,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,bulk-p2v,baseline,-,3,,lost-update 50ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,baseline,-,3,,lost-update 200ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,baseline,-,3,,stale-snapshot 50ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,baseline,-,3,,lastwrite,0,0.0,0.0,0.708,0
+80,bulk-p2v,baseline,-,3,,conntrack INVALID,0,0.0,0.0,0.708,0
+80,bulk-p2v,baseline,-,3,,Suricata 경보,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,30,3,60.3,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,30,3,60.3,lost-update 50ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,30,3,60.3,lost-update 200ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,30,3,60.3,stale-snapshot 50ms,2,0.67,0.094,0.992,0
+80,bulk-p2v,migration,30,3,60.3,lastwrite,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,30,3,60.3,conntrack INVALID,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,30,3,60.3,Suricata 경보,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,100,3,132.0,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,100,3,132.0,lost-update 50ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,100,3,132.0,lost-update 200ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,100,3,132.0,stale-snapshot 50ms,1,1.0,0.008,0.906,0
+80,bulk-p2v,migration,100,3,132.0,lastwrite,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,100,3,132.0,conntrack INVALID,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,100,3,132.0,Suricata 경보,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,500,3,536.2,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,500,3,536.2,lost-update 50ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,500,3,536.2,lost-update 200ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,500,3,536.2,stale-snapshot 50ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,500,3,536.2,lastwrite,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,500,3,536.2,conntrack INVALID,0,0.0,0.0,0.708,0
+80,bulk-p2v,migration,500,3,536.2,Suricata 경보,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,30,3,56.0,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,30,3,56.0,lost-update 50ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,30,3,56.0,lost-update 200ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,30,3,56.0,stale-snapshot 50ms,2,1.33,0.094,0.992,0
+80,bulk-p2v,pause+drop,30,3,56.0,lastwrite,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,30,3,56.0,conntrack INVALID,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,30,3,56.0,Suricata 경보,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,100,3,126.1,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,100,3,126.1,lost-update 50ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,100,3,126.1,lost-update 200ms,1,0.33,0.008,0.906,0
+80,bulk-p2v,pause+drop,100,3,126.1,stale-snapshot 50ms,2,1.0,0.094,0.992,0
+80,bulk-p2v,pause+drop,100,3,126.1,lastwrite,1,0.33,0.008,0.906,0
+80,bulk-p2v,pause+drop,100,3,126.1,conntrack INVALID,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,100,3,126.1,Suricata 경보,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,500,3,526.1,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,500,3,526.1,lost-update 50ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,500,3,526.1,lost-update 200ms,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,500,3,526.1,stale-snapshot 50ms,1,0.33,0.008,0.906,0
+80,bulk-p2v,pause+drop,500,3,526.1,lastwrite,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,500,3,526.1,conntrack INVALID,0,0.0,0.0,0.708,0
+80,bulk-p2v,pause+drop,500,3,526.1,Suricata 경보,0,0.0,0.0,0.708,0
+80,rr-p2v,baseline,-,3,,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,rr-p2v,baseline,-,3,,lost-update 50ms,0,0.0,0.0,0.708,0
+80,rr-p2v,baseline,-,3,,lost-update 200ms,0,0.0,0.0,0.708,0
+80,rr-p2v,baseline,-,3,,stale-snapshot 50ms,0,0.0,0.0,0.708,0
+80,rr-p2v,baseline,-,3,,lastwrite,0,0.0,0.0,0.708,0
+80,rr-p2v,baseline,-,3,,conntrack INVALID,0,0.0,0.0,0.708,0
+80,rr-p2v,baseline,-,3,,Suricata 경보,0,0.0,0.0,0.708,0
+80,rr-p2v,migration,30,3,59.6,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,rr-p2v,migration,30,3,59.6,lost-update 50ms,0,0.0,0.0,0.708,0
+80,rr-p2v,migration,30,3,59.6,lost-update 200ms,3,4.67,0.292,1.0,0
+80,rr-p2v,migration,30,3,59.6,stale-snapshot 50ms,3,5.67,0.292,1.0,0
+80,rr-p2v,migration,30,3,59.6,lastwrite,3,6.67,0.292,1.0,0
+80,rr-p2v,migration,30,3,59.6,conntrack INVALID,0,0.0,0.0,0.708,0
+80,rr-p2v,migration,30,3,59.6,Suricata 경보,0,0.0,0.0,0.708,0
+80,rr-p2v,migration,100,3,128.8,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,rr-p2v,migration,100,3,128.8,lost-update 50ms,0,0.0,0.0,0.708,0
+80,rr-p2v,migration,100,3,128.8,lost-update 200ms,3,8.0,0.292,1.0,0
+80,rr-p2v,migration,100,3,128.8,stale-snapshot 50ms,3,12.0,0.292,1.0,0
+80,rr-p2v,migration,100,3,128.8,lastwrite,3,8.0,0.292,1.0,0
+80,rr-p2v,migration,100,3,128.8,conntrack INVALID,0,0.0,0.0,0.708,0
+80,rr-p2v,migration,100,3,128.8,Suricata 경보,0,0.0,0.0,0.708,0
+80,rr-p2v,migration,500,3,533.6,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,rr-p2v,migration,500,3,533.6,lost-update 50ms,0,0.0,0.0,0.708,0
+80,rr-p2v,migration,500,3,533.6,lost-update 200ms,3,6.0,0.292,1.0,0
+80,rr-p2v,migration,500,3,533.6,stale-snapshot 50ms,3,10.33,0.292,1.0,0
+80,rr-p2v,migration,500,3,533.6,lastwrite,0,0.0,0.0,0.708,0
+80,rr-p2v,migration,500,3,533.6,conntrack INVALID,0,0.0,0.0,0.708,0
+80,rr-p2v,migration,500,3,533.6,Suricata 경보,0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,30,3,56.0,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,30,3,56.0,lost-update 50ms,0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,30,3,56.0,lost-update 200ms,3,8.0,0.292,1.0,0
+80,rr-p2v,pause+drop,30,3,56.0,stale-snapshot 50ms,3,12.0,0.292,1.0,0
+80,rr-p2v,pause+drop,30,3,56.0,lastwrite,3,4.0,0.292,1.0,0
+80,rr-p2v,pause+drop,30,3,56.0,conntrack INVALID,0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,30,3,56.0,Suricata 경보,0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,100,3,126.1,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,100,3,126.1,lost-update 50ms,0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,100,3,126.1,lost-update 200ms,0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,100,3,126.1,stale-snapshot 50ms,3,13.0,0.292,1.0,0
+80,rr-p2v,pause+drop,100,3,126.1,lastwrite,3,8.0,0.292,1.0,0
+80,rr-p2v,pause+drop,100,3,126.1,conntrack INVALID,0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,100,3,126.1,Suricata 경보,0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,500,3,526.0,strict (정상 검증기),0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,500,3,526.0,lost-update 50ms,0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,500,3,526.0,lost-update 200ms,3,16.0,0.292,1.0,0
+80,rr-p2v,pause+drop,500,3,526.0,stale-snapshot 50ms,3,8.0,0.292,1.0,0
+80,rr-p2v,pause+drop,500,3,526.0,lastwrite,0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,500,3,526.0,conntrack INVALID,0,0.0,0.0,0.708,0
+80,rr-p2v,pause+drop,500,3,526.0,Suricata 경보,0,0.0,0.0,0.708,0
