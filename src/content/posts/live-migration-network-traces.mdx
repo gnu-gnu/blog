@@ -10,6 +10,7 @@ draft: false
 
 import Figure from '../../components/Figure.astro';
 import LiveMigrationTraces from '../../components/diagrams/LiveMigrationTraces.jsx';
+import VmclockMechanism from '../../components/diagrams/VmclockMechanism.jsx';
 
 **TL;DR**
 
@@ -163,6 +164,31 @@ reject 모드에서는 애플리케이션 연결이 실제로 끊겼습니다. �
 
 **vmclock은 오탐 없이 모두 잡았습니다. vmclock이 없으면 메모리 쓰기 지연이 유일하게 정지와 구별되는 선행 신호였습니다.**
 
+### vmclock disruption_marker는 어떻게 동작하나
+
+하이퍼바이저가 게스트에 메모리 페이지 하나를 공유하고(ACPI CID `VMCLOCK`), 게스트 드라이버(`ptp_vmclock`)가 이를 `/dev/vmclock0`으로 노출합니다. 페이지의 핵심 필드는 두 개입니다.
+
+| 필드 | 의미 |
+| --- | --- |
+| `seq_count` | seqlock. 홀수면 하이퍼바이저가 갱신 중 |
+| `disruption_marker` | CPU 카운터가 끊길 때 반복되지 않는 새 값으로 바뀜 |
+
+ABI 헤더는 이 장치를 만든 이유를 라이브 마이그레이션으로 명시합니다. 마이그레이션하면 같은 사양의 호스트라도 CPU 카운터(TSC 등)의 실제 주파수가 예고 없이 바뀌고(사양 허용치 보통 ±50ppm), 카운터 값도 튈 수 있습니다. 원본 호스트에서 NTP로 맞춘 보정이 무효가 되므로, 하이퍼바이저가 marker를 바꿔 "보정을 버리라"고 알립니다.
+
+<Figure caption="QEMU 10.0 구현과 랩 실측 값. 대상 호스트가 디바이스 상태를 복원할 때만 marker가 바뀌고, 같은 호스트의 정지·재개에는 이 단계가 없습니다.">
+  <VmclockMechanism />
+</Figure>
+
+마이그레이션이 감지되는 이유는 marker를 바꾸는 시점에 있습니다. QEMU는 디바이스 상태를 복원하는 `post_load`에서만 marker를 1 올립니다. 이 함수는 마이그레이션이나 스냅샷 복원으로 상태를 받은 쪽에서만 실행되고, 같은 호스트에서 멈췄다 재개하는 정지에서는 실행되지 않습니다. 랩에서도 마이그레이션 1회마다 marker +1, seq_count +2였고 정지에서는 변화가 없었습니다.
+
+클라우드 환경에서 읽을 때 주의할 점은 세 가지입니다.
+
+- **marker를 언제 올리는지는 하이퍼바이저 정책입니다.** ABI는 "예: 라이브 마이그레이션"이라고만 정의합니다. 정의상 카운터가 끊길 때 바뀌는 값이므로, 같은 호스트에서의 일시 정지처럼 카운터가 이어지는 이벤트에는 바뀌지 않는다고 읽는 것이 자연스럽고 QEMU도 그렇게 구현합니다. 다만 사업자 구현이 같다는 보장은 없습니다.
+- **QEMU는 기본 모드만 제공합니다.** 랩의 페이지는 `counter_id`가 무효, `clock_status`가 unknown이었습니다. 시계 보정값까지 제공하는 고급 모드는 하이퍼바이저가 채워야 합니다.
+- **사전 예고 플래그도 정의되어 있습니다.** `flags`에 `DISRUPTION_SOON`(약 하루 전)과 `DISRUPTION_IMMINENT`(약 한 시간 전)가 있습니다. 사업자가 이 플래그를 세운다면 유지보수 전 경고로 쓸 수 있지만, 실제로 세우는지는 확인하지 못했습니다. 최신 mainline 드라이버는 하이퍼바이저가 알림을 지원하면 `poll()`로 변화를 기다릴 수 있고, 이번 랩은 10ms 폴링을 썼습니다.
+
+### 다른 신호와 비교
+
 게스트에서 `/dev/vmclock0`을 10ms 간격으로 읽고, 다른 신호와 비교했습니다.
 
 | 신호 | migration | pause 오탐 | 링크·baseline 오탐 | 지연 중앙값 |
@@ -217,5 +243,5 @@ vmclock이 없는 환경을 위해 게스트 프로브를 추가했습니다(135
 ### 참고
 
 1. Clark et al., [Live Migration of Virtual Machines](https://www.usenix.org/legacy/event/nsdi05/tech/full_papers/clark/clark.pdf), NSDI 2005
-2. QEMU `hw/acpi/vmclock.c`, Linux `drivers/ptp/ptp_vmclock.c` (mainline 6.13+)
+2. Linux `include/uapi/linux/vmclock-abi.h`(필드 정의와 설계 의도), `drivers/ptp/ptp_vmclock.c`(게스트 드라이버, mainline 6.13+), QEMU `hw/acpi/vmclock.c`(post_load에서 marker 갱신)
 3. [Suricata](https://suricata.io/), Linux netfilter conntrack
