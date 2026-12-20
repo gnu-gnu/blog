@@ -31,7 +31,7 @@ export default function LiveMigrationTraces() {
       {/* 정지 구간 강조 */}
       <rect x={XS} y={20} width={XR - XS} height={392} fill={tint} />
       {[ROW.mem, ROW.net, ROW.vmc].map((y) => (
-        <line key={y} x1={X0} x2={X1} y1={y} y2={y} stroke={grid} strokeWidth="1.5" />
+        <line key={y} x1={y === ROW.mem ? X0 : XS} x2={X1} y1={y} y2={y} stroke={grid} strokeWidth="1.5" />
       ))}
 
       {/* 행 라벨 */}
@@ -64,13 +64,12 @@ export default function LiveMigrationTraces() {
       {retrans.map((x) => (
         <circle key={x} cx={x} cy={ROW.net} r="8" fill={c2} stroke="var(--surface)" strokeWidth="2" />
       ))}
-      <text x={X0} y={ROW.net + 7} fill={muted} fontSize="20">정지 중 도착한 패킷</text>
-      <text x={556} y={ROW.net - 22} textAnchor="middle" fill={muted} fontSize="20">소실</text>
-      <text x={(XR + X1) / 2} y={ROW.net + 40} textAnchor="middle" fill={muted} fontSize="20">같은 seq 재전송</text>
+      <text x={XS - 10} y={ROW.net + 7} textAnchor="end" fill={muted} fontSize="20">원본 쪽에 도착, 버려짐</text>
+      <text x={X1} y={ROW.net + 44} textAnchor="end" fill={muted} fontSize="20">새 위치로 같은 seq 재전송</text>
 
       {/* vmclock marker */}
       <path d={`M ${XR + 10} ${ROW.vmc - 12} L ${XR + 22} ${ROW.vmc} L ${XR + 10} ${ROW.vmc + 12} L ${XR - 2} ${ROW.vmc} Z`} fill={c3} stroke="var(--surface)" strokeWidth="2" />
-      <text x={XS - 12} y={ROW.vmc + 7} textAnchor="end" fill={muted} fontSize="20">marker 증가 (재개 후 6.4ms) →</text>
+      <text x={X1} y={ROW.vmc + 44} textAnchor="end" fill={muted} fontSize="20">재개 후 6.4ms에 marker 증가</text>
     </svg>
   );
 }
