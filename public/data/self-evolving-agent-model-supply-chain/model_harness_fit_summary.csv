@@ -1,0 +1,14 @@
+model,run,role,condition,metric,value,note
+Qwen3.8-27B (FP8),local,finder (default),harness tuned on this model; single run per condition,baseline verdict correct,50/54,
+Qwen3.8-27B (FP8),local,finder (default),harness tuned on this model; single run per condition,synthetic 7 cases fully solved,7/7,
+EXAONE 4.5 33B (FP8),local,finder comparison,harness tuned on Qwen3.8-27B; single run per condition,synthetic 7 cases fully solved,1/7,failures mostly output-format mismatch and turn exhaustion; harness fit not general capability
+EXAONE 4.5 33B (FP8),local,finder comparison,harness tuned on Qwen3.8-27B; knowledge built with Qwen3.8-27B,synthetic 7 cases fully solved,6/7,knowledge was model-bound
+EXAONE 4.5 33B (FP8),local,finder comparison,harness tuned on Qwen3.8-27B; knowledge self-accumulated,synthetic 7 cases fully solved,0/7,
+EXAONE 4.5 33B (FP8),local,finder comparison,knowledge re-tailored for EXAONE; thinking mode on,synthetic 7 cases fully solved,3/7,
+Qwen3.8-Flash-Next (local quantized build),local,finder comparison,harness tuned on Qwen3.8-27B,runs solved,20/39,
+Qwen3.8-Flash-Next (local quantized build),local,finder,knowledge bundle on vs off,cases solved,11/12 vs 5/12,time about 3x with knowledge off
+Qwen3.8-Flash-Next (local quantized build),local,analyzer generation,,analyzers adopted,0,
+"Qwen3.8-27B, Microsoft Decision-1, EXAONE 4.5 33B, rule-based selector",mixed,action selector,action space narrowed to verified function candidates,cases solved (each),8/8,ceiling: harness absorbed the choice; not evidence of equal models
+DeepSeek V4.1 Flash,API,re-judge,abbreviated trace summary only,verdict correct,45/54,0 originally wrong verdicts corrected; information loss from summarization mixed in
+Microsoft Decision-1,API,re-judge,abbreviated trace summary only,verdict correct,43/54,0 corrected
+Qwen3.8-27B (FP8),local,re-judge,abbreviated trace summary only,verdict correct,40/54,0 corrected
