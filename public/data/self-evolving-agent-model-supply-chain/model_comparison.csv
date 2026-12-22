@@ -1,0 +1,12 @@
+model,run,role,metric,value
+Qwen3.8-27B (FP8),local,finder (default),baseline verdict correct,50/54
+Qwen3.8-27B (FP8),local,finder (default),synthetic 7 cases fully solved,7/7
+EXAONE 4.5 33B (FP8),local,finder comparison,synthetic 7 cases fully solved (harness tuned on Qwen),1/7
+EXAONE 4.5 33B (FP8),local,finder comparison,synthetic 7 cases fully solved with Qwen-built knowledge,6/7
+EXAONE 4.5 33B (FP8),local,finder comparison,synthetic 7 cases fully solved with own knowledge,0/7
+EXAONE 4.5 33B (FP8),local,finder comparison,synthetic 7 cases fully solved with EXAONE-tailored knowledge + thinking,3/7
+Qwen3.8-Flash-Next,local,finder comparison,runs solved,20/39
+Qwen3.8-Flash-Next,local,analyzer generation,analyzers adopted,0
+DeepSeek V4.1 Flash,API,summary re-judge,verdict correct,45/54
+Microsoft Decision-1,API,summary re-judge,verdict correct,43/54
+Qwen3.8-27B (FP8),local,summary re-judge,verdict correct,40/54

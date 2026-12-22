@@ -1,0 +1,5 @@
+metric,human_written_prompt,coach_edited_prompt,pairs
+pair_score,0.400,0.575,20
+benign_alarms,12,5,20
+compromise_evidence_recovered,8,8,20
+compromise_submitted_as_clean,1,6,20
