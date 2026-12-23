@@ -1,10 +1,10 @@
 model,run,role,condition,metric,value,note
 Qwen3.8-27B (FP8),local,finder (default),harness tuned on this model; single run per condition,baseline verdict correct,50/54,
 Qwen3.8-27B (FP8),local,finder (default),harness tuned on this model; single run per condition,synthetic 7 cases fully solved,7/7,
+Qwen3.8-27B (FP8),local,finder comparison,given KB tailored for EXAONE 4.5,synthetic 7 cases fully solved,6/7,verdict 7/7; benign FP 0/2; weakens single explanation that EXAONE failed only due to Qwen-biased KB
 EXAONE 4.5 33B (FP8),local,finder comparison,harness tuned on Qwen3.8-27B; single run per condition,synthetic 7 cases fully solved,1/7,failures mostly output-format mismatch and turn exhaustion; harness fit not general capability
-EXAONE 4.5 33B (FP8),local,finder comparison,harness tuned on Qwen3.8-27B; knowledge built with Qwen3.8-27B,synthetic 7 cases fully solved,6/7,knowledge was model-bound
-EXAONE 4.5 33B (FP8),local,finder comparison,harness tuned on Qwen3.8-27B; knowledge self-accumulated,synthetic 7 cases fully solved,0/7,
-EXAONE 4.5 33B (FP8),local,finder comparison,knowledge re-tailored for EXAONE; thinking mode on,synthetic 7 cases fully solved,3/7,
+EXAONE 4.5 33B (FP8),local,finder comparison,given its own tailored KB,synthetic 7 cases fully solved,0/7,verdict 1/7; benign FP 0/2
+EXAONE 4.5 33B (FP8),local,finder comparison,knowledge re-tailored for EXAONE (v4); thinking mode on,synthetic 7 cases fully solved,3/7,verdict 6/7; benign FP 1/2; combined across 3 non-overlapping runs
 Qwen3.8-Flash-Next (local quantized build),local,finder comparison,harness tuned on Qwen3.8-27B,runs solved,20/39,
 Qwen3.8-Flash-Next (local quantized build),local,finder,knowledge bundle on vs off,cases solved,11/12 vs 5/12,time about 3x with knowledge off
 Qwen3.8-Flash-Next (local quantized build),local,analyzer generation,,analyzers adopted,0,
