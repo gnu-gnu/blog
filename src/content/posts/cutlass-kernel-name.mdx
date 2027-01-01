@@ -509,3 +509,5 @@ nvcc -O3 -Xptxas -O2 my_kernel.cu
 - 분기가 줄어든 커널: 37개 → **38개**, 그중 3% 이상 빨라진 커널: 6개 → **7개**
 
 본문의 숫자와 그림은 위와 같이 고쳤습니다. 실험으로 도출한 결론에는 변화가 없습니다.
+
+재검증 과정에서는 RTX PRO 6000 외에 DGX Spark에서도 같은 커널을 재 봤습니다. 원자료와 통계, 해석은 [재검증 전체 결과](https://github.com/gnu-gnu/cuda-kernel-name-effect/blob/main/rerun/README.md)를 참고해 주세요.
