@@ -1,0 +1,19 @@
+---
+// 절 끝 요약 상자. must: 꼭 알 것, more: 알면 좋은 것 (HTML 문자열 배열)
+interface Props { must: string[]; more?: string[] }
+const { must, more = [] } = Astro.props;
+---
+<aside class="recap" aria-label="이 절의 요약">
+  <div><p class="k">꼭 알 것</p><ul>{must.map((t) => <li set:html={t} />)}</ul></div>
+  {more.length > 0 && <div class="more"><p class="k">알면 좋은 것</p><ul>{more.map((t) => <li set:html={t} />)}</ul></div>}
+</aside>
+<style>
+  .recap { max-width: 760px; margin: 28px 0 8px; display: grid; grid-template-columns: 1fr 1fr; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; font-size: 15px; line-height: 1.65; }
+  .recap > div { padding: 14px 18px 12px; background: var(--accent-soft); }
+  .recap > .more { background: var(--surface); }
+  .recap > div:only-child { grid-column: 1 / -1; }
+  .recap .k { margin: 0 0 6px; font-weight: 700; font-size: 14px; }
+  .recap ul { margin: 0; padding-left: 18px; }
+  .recap li { margin: 3px 0; }
+  @media (max-width: 640px) { .recap { grid-template-columns: 1fr; } }
+</style>
